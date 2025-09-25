@@ -1,6 +1,14 @@
 # Website Editing Guide
 Welcome to the editing guide for our website. This wiki explains how to manage content, edit Elementor templates, and use shortcodes to add reusable sections.
 
+### Website Features
+- Hamburger menu on desktop view.
+- Navigation header is transparent at top of page.
+- Use shortcodes like [elementor_template id="1234"] to add content saved as an Elementor template.
+- Add authors to products via attributes.
+- Add bulk-discount price to products via attributes.
+- Add minimum bulk-discount Qty to products via attributes.
+
 ## Elementor Templates
 [Adding Elementor Templates with Shortcodes](Adding-Elementor-Templates-with-Shortcoeds)
 
