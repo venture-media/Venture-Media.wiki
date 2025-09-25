@@ -17,4 +17,4 @@ Ensure the attributes are visible on the product page and save.
 The bulk price will show automatically under the product title.
 
 
-<img width="1456" height="480" alt="Image" src="https://github.com/user-attachments/assets/374dd422-e87a-4afe-93b0-63a9b831f103" />
+<img width="100%" height="480" alt="Image" src="https://github.com/user-attachments/assets/374dd422-e87a-4afe-93b0-63a9b831f103" />
