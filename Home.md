@@ -17,3 +17,6 @@ Welcome to the editing guide for our website. This wiki explains how to manage c
 
 ## WooCommerce
 [How to Add Bulk Pricing in WooCommerce](How-to-Add-Bulk-Pricing-in-WooCommerce)
+
+## Troubleshooting
+[Troubleshooting](Troubleshooting)
