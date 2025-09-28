@@ -20,3 +20,6 @@ Welcome to the editing guide for our website. This wiki explains how to manage c
 
 ## Troubleshooting
 [Troubleshooting](Troubleshooting)
+
+## Elementor Pro license expires
+[What breaks if Elementor Pro license expires](What-breaks-if-Elementor-Pro-license-expires)
