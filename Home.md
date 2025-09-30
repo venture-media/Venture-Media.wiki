@@ -8,6 +8,7 @@ Welcome to the editing guide for our website. This wiki explains how to manage c
 - Add authors to products via attributes.
 - Add bulk-discount price to products via attributes.
 - Add minimum bulk-discount Qty to products via attributes.
+- Staff member role with front-end profile editing for staff members.
 
 ## Elementor Templates
 [Adding Elementor Templates with Shortcodes](Adding-Elementor-Templates-with-Shortcoeds)
