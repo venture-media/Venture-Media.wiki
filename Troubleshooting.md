@@ -22,4 +22,7 @@ If you encounter a Server Error 500 while saving/updating on Elementor, it means
 To increase the php memory limit, you have the following options:
 
 1.  Contact you hosting provider and ask them to increase the php memory limit to 512M.
-2.  Install *'WPIDE – File Manager & Code Editor'* plugin to gain access to your site files. Then add this line into your wp-config.php *file: define('WP_MEMORY_LIMIT', '512M');*
+2.  Install the *'File Manager'* plugin to gain access to your site files. Then add this line into your wp-config.php file just above the line that says; /* That's all, stop editing! Happy publishing. */
+
+* `define('WP_MEMORY_LIMIT', '512M');          // Frontend memory limit`
+* `define('WP_MAX_MEMORY_LIMIT', '512M');      // Admin/dashboard memory limit`
