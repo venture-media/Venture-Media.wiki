@@ -10,3 +10,16 @@ The WooCommerce colors are linked to Elementors colors in the WooCommerce.css st
 - On the right, *#221f21* is the fallback color (when Elementor colors are not found). - **Don't modify**
 
 Only modify the Elementor colors.
+
+## Server Error 500
+
+If you encounter a Server Error 500 while saving/updating on Elementor, it means the php memory limit is too low.
+
+- The default php memory limit is usually 128M.
+- Elementor recommends a php memory limit of 512M.
+- You can check the limit via */wp-admin/site-health.php?tab=debug* under the *'Server'* dropdown.
+
+To increase the php memory limit, you have the following options:
+
+1.  Contact you hosting provider and ask them to increase the php memory limit to 512M.
+2.  Install *'WPIDE – File Manager & Code Editor'* plugin to gain access to your site files. Then add this line into your wp-config.php *file: define('WP_MEMORY_LIMIT', '512M');*
