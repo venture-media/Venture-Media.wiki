@@ -4,7 +4,7 @@ The WooCommerce colors are linked to Elementors colors in the WooCommerce.css st
 
 generatepress-child/css/11-woocommerce.css
 
-<img width="100%" height="auto" alt="Image" src="/docs/Screenshot From 2025-10-06 22-06-08.png" />
+<img width="100%" height="auto" alt="Screenshot" src="https://github.com/venture-media/Venture-Media/blob/182e2efa04f0fdef4f63672eed11c8f91cac9759/docs/Screenshot-From-2025-10-06-22-16-26.png" />
 
 - On the left, *--color-primary* is the color set on the WooCommerce stylesheet. - **Don't modify**
 - On the center, *--e-global-color-primary* is the Elementor colors.
