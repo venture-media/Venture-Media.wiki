@@ -11,7 +11,7 @@ Welcome to the editing guide for our website. This wiki explains how to manage c
 - Staff member role with front-end profile editing for staff members.
 
 ## Elementor Templates
-[Adding Elementor Templates with Shortcodes](Adding-Elementor-Templates-with-Shortcoeds)
+[Adding Elementor Templates with Shortcodes](Adding-Elementor-Templates-with-Shortcodes)
 
 ## Branding
 [Branding](Branding)
